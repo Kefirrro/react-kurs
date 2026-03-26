@@ -1,8 +1,0 @@
-sequenceDiagram
-    participant browser
-    participant server
-
-    browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note_spa<br/>with JSON data { content, date }
-    activate server
-    server-->>browser: {"message": "note created successfully"}
-    deactivate server
